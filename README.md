@@ -219,4 +219,4 @@ public class Demo {
 ## 作者
 
 - 作者：fzn128
-- 仓库：https://github.com/yourname/your-repo
+- 仓库：https://github.com/fzn128/xiangqi-check
